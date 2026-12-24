@@ -25,7 +25,25 @@ main{max-width:640px;margin:0 auto;padding:14px 12px 0}
 .bez label{font-size:14px;display:block;opacity:.95}
 .bez input{width:100%;margin-top:4px;font:inherit;font-size:18px;padding:11px 12px;border-radius:10px;border:0;background:rgba(255,255,255,.96);color:#232018}
 .hint{font-size:14px;color:var(--muted);margin:0 0 10px}
-.str{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:10px}
+.str{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
+.skopf{display:flex;align-items:center;gap:10px;width:100%;min-height:60px;padding:10px 14px;border:0;background:transparent;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.skopf .pf{flex:none;width:22px;height:22px;display:inline-flex;align-items:center;justify-content:center;transition:transform .15s;color:var(--muted)}
+.skopf .pf::before{content:"";width:9px;height:9px;border-right:3px solid currentColor;border-bottom:3px solid currentColor;transform:rotate(-45deg);margin-left:-4px}
+.str.auf .skopf .pf{transform:rotate(90deg)}
+.skopf .sname{flex:1;font-size:19px;font-weight:700;line-height:1.2;overflow-wrap:anywhere}
+.skopf .shw{flex:none;font-size:14px;color:var(--muted)}
+.skopf .sfort{flex:none;font-size:15px;font-weight:700;color:var(--muted);background:var(--bg);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.skopf .sfort.ok{background:#e3f1d6;color:#2f5d12}
+.sbar{height:4px;background:var(--line);display:flex}.sbar i{display:block;height:100%}.sbar .e{background:#6d9f45}.sbar .x{background:#d27a73}
+.sbody{padding:4px 14px 14px;border-top:1px solid var(--line)}
+.alleauf{display:flex;gap:8px;justify-content:flex-end;margin:0 0 8px}.alleauf .mini{min-height:38px;padding:6px 10px;font-size:14px}
+.hinweis{display:flex;gap:8px;align-items:flex-start;background:var(--weak);border:1px solid var(--gelb);border-radius:10px;padding:6px 8px;margin:4px 0 8px}
+.hinweis span{font-size:20px;line-height:1.6}.hinweis .notiz{border:0;background:transparent;min-height:0;padding:4px 0}
+.we-h{display:block;font-size:14px;color:light-dark(#7a5a00,#f2cf6b);background:var(--weak);border-radius:6px;padding:2px 6px;margin-top:3px;width:fit-content;max-width:100%}
+.we-k{display:block;font-size:14px;color:light-dark(#1f4f8a,#9cc3f5);margin-top:3px}
+.we-b button.kom{min-width:48px;font-size:18px;font-weight:400}.we-b button.kom.hat{border-color:#7aa3d6;background:light-dark(#eaf2fc,#1d2a3a)}
+.rest{width:100%;margin-top:8px}
+.stift{color:var(--muted);font-size:15px}.str .name.klein-n{font-size:15px;font-weight:600;color:var(--muted);padding:6px 0;border-bottom:1px dashed var(--line)}.str .name.klein-n:focus{color:var(--ink)}.str .weg{width:44px;height:44px;font-size:22px}
 .str.fertig{border-color:var(--gelb);background:var(--weak)}
 .str .kopf{display:flex;gap:8px;align-items:center}
 .str .name{flex:1;font:inherit;font-size:19px;font-weight:700;border:0;background:transparent;color:var(--ink);padding:8px 0;border-bottom:2px dashed transparent}
@@ -39,6 +57,18 @@ main{max-width:640px;margin:0 auto;padding:14px 12px 0}
 .step input{width:100%;text-align:center;font:inherit;font-size:24px;font-weight:700;border:0;background:transparent;color:var(--ink);height:56px}
 .alle{font-size:15px;font-weight:600;color:var(--rot);background:none;border:0;padding:8px 0 2px}
 .extra{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}
+.we-kopf{display:flex;justify-content:space-between;align-items:baseline;margin:6px 0 4px;font-size:15px;color:var(--muted)}
+.we-kopf b{color:var(--ink);font-size:17px}
+.we{display:flex;align-items:center;gap:8px;padding:10px 0;border-top:1px solid var(--line)}
+.we.st1{background:linear-gradient(90deg,light-dark(#f1f8ea,#1f2a17),transparent 70%)}.we.st2{background:linear-gradient(90deg,light-dark(#fcefee,#2e1c1a),transparent 70%)}
+.we:first-of-type{border-top:0}
+.we-n{flex:1;min-width:0;font-size:17px;line-height:1.25}
+.we-n b{font-weight:600;overflow-wrap:anywhere}.we-n .nr{color:var(--muted);font-size:15px;white-space:nowrap}.we-n .nz{display:block;font-size:13px;color:var(--muted)}
+.we-b{display:flex;gap:6px;flex:none}
+.we-b button{font:inherit;font-size:20px;font-weight:700;min-width:58px;min-height:52px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--muted);padding:0 8px}
+.we-b button.ja.an{background:#e3f1d6;border-color:#6d9f45;color:#2f5d12}
+.we-b button.nein.an{background:#fbe3e1;border-color:#d27a73;color:#a12621}
+.we.st1 .we-n b{color:#2f5d12}.we.st2 .we-n b{color:#a12621}
 .mini{font:inherit;font-size:15px;font-weight:600;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:9px 12px;min-height:44px}
 .notiz{width:100%;font:inherit;font-size:17px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg);color:var(--ink);min-height:52px;resize:vertical}
 .onl{display:flex;align-items:center;gap:8px;flex-wrap:wrap;width:100%;background:light-dark(#eef4e6,#24301a);border-radius:10px;padding:6px 10px;font-size:15px}.onl b{margin-right:auto}
@@ -134,6 +164,20 @@ button:focus-visible,input:focus-visible,a:focus-visible,select:focus-visible,te
   <div class="fehler" id="zFehler"></div>
   <div class="stack"><button class="btn" id="zOk">Hinzufügen</button><button class="btn zwei" id="zKorr">Online-Betrag auf 0 setzen</button><button class="btn zwei" data-zu="pZahlung">Abbrechen</button></div>
 </div></div>
+<div class="panel" id="pWe"><div class="box">
+  <h2>Wohneinheit hinzufügen</h2>
+  <p style="margin:0 0 8px"><b id="weStr"></b></p>
+  <input class="eing" id="weName" placeholder="Name, z. B. Familie Müller" aria-label="Name" autocomplete="off" style="margin-bottom:8px">
+  <input class="eing" id="weNr" placeholder="Haus-Nr." aria-label="Hausnummer" autocomplete="off">
+  <div class="fehler" id="weFehler"></div>
+  <div class="stack"><button class="btn" id="weOk">Hinzufügen</button><button class="btn zwei" data-zu="pWe">Abbrechen</button></div>
+</div></div>
+<div class="panel" id="pKom"><div class="box">
+  <h2>Kommentar</h2>
+  <p style="margin:0 0 4px"><b id="kWer"></b></p><p class="klein" id="kHinw" style="margin:0 0 8px"></p>
+  <textarea class="notiz" id="kText" rows="3" placeholder="z. B. bitte nächstes Jahr nachmittags kommen, Spende per Überweisung …" aria-label="Kommentar"></textarea>
+  <div class="stack"><button class="btn" id="kOk">Speichern</button><button class="btn zwei" id="kWeg">Kommentar löschen</button><button class="btn zwei" data-zu="pKom">Abbrechen</button></div>
+</div></div>
 <div class="panel" id="pHinweis"><div class="box"><h2>Hinweis</h2><p id="hinweisText"></p><div class="stack"><button class="btn" data-zu="pHinweis">OK</button></div></div></div>
 <script>
 /* qrcode-generator 1.4.4 – Copyright (c) 2009 Kazuhiko Arase – MIT-Lizenz */
@@ -148,10 +192,10 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
 </script>
 <script>
 {
-const APP_VERSION = "0.6";
+const APP_VERSION = "0.8";
 const GE = () => (B && B.ge) || "Gruppe", GM = () => (B && (B.gm || B.ge)) || "Gruppen";
 const BEISPIEL = {t:"zb",v:1,bsp:1,ge:"Gruppe",gm:"Gruppen",ti:"Sternsingeraktion",a:"beispiel",j:2025,g:"beispiel",nr:"3",n:"Beispiel-Tour",b:"",
-  s:[["An der Friedenshöhe",5,0],["Bremer Strasse",10,0],["Feldstrasse",3,0],["Kleestrasse",2,0]]};
+  w:1, s:[["An der Friedenshöhe",3,0,"",0,[["Familie Becker","3",0,"Hund im Garten"],["Familie Yilmaz","5",0,""],["Haus Sonnenhof","7",0,"Eingang hinten"]]],["Bremer Strasse",10,0],["Feldstrasse",3,0],["Kleestrasse",2,0]]};
 
 /* Kodierung: JSON → deflate-raw → Base32 */
 const B32 = "abcdefghijklmnopqrstuvwxyz234567";
@@ -174,6 +218,53 @@ const sichern = () => { if(B.bsp) return; try{ localStorage.setItem(key(), JSON.
 try{ navigator.storage && navigator.storage.persist && navigator.storage.persist(); }catch(e){}
 const online = () => B.p && B.p[1] ? {name:B.p[0]||"Online spenden", link:B.p[1], text:B.p[2]||""} : null;
 
+/* Wohneinheiten je Straße: s[5] = [[Name, Haus-Nr., Status 0/1/2, Notiz, Index in Zeasy oder -1]] */
+const weListe = s => Array.isArray(s[5]) && s[5].length ? s[5] : null;
+const weSync = s => { const L = weListe(s); if(L){ s[1] = L.length; s[2] = L.filter(u=>u[2]===1).length; } };
+/* Auf-/Zuklappen je Straße (auf diesem Handy gemerkt) */
+const istAuf = i => { if(!Array.isArray(B.o)){ const f = B.s.findIndex(s=>!(s[1]>0 && s[2]>=s[1])); B.o = [f<0?0:f]; } return B.o.includes(i); };
+const fort = s => { const L = B.w ? weListe(s) : null; const e = L ? L.filter(u=>u[2]===1).length : +s[2]||0, n = L ? L.length : +s[1]||0, nein = L ? L.filter(u=>u[2]===2).length : 0;
+  return {e, n, nein, offen: L ? L.filter(u=>!u[2]).length : Math.max(0,n-e), pct: n ? Math.round(100*(e+nein)/n) : 0, hinw: (L?L.filter(u=>u[3]).length:0) + (s[3]?1:0)}; };
+function kopfHtml(s, i){
+  const f = fort(s), L = B.w ? weListe(s) : null, ok = f.n>0 && f.offen===0;
+  return `<span class="pf" aria-hidden="true"></span><span class="sname">${esc(s[0]||"(neue Straße)")}</span>
+    ${f.hinw ? `<span class="shw" title="Hinweise">💡${f.hinw}</span>` : ""}
+    <span class="sfort ${ok?"ok":""}">${ok?"✓ fertig":(L?`${f.e+f.nein} von ${f.n}`:`${f.e} von ${f.n}`)}</span>`;
+}
+function weZeile(u, j){
+  return `<div class="we st${u[2]}" data-j="${j}">
+    <div class="we-n"><b>${esc(u[0]||"(ohne Name)")}</b>${u[1]?` <span class="nr">Nr. ${esc(u[1])}</span>`:""}
+      ${u[3]?`<span class="we-h">💡 ${esc(u[3])}</span>`:""}${u[5]?`<span class="we-k">💬 ${esc(u[5])}</span>`:""}</div>
+    <div class="we-b"><button class="kom ${u[5]?"hat":""}" data-act="we-kom" aria-label="Kommentar">💬</button><button class="ja ${u[2]===1?"an":""}" data-act="we" data-v="1" aria-label="angetroffen" aria-pressed="${u[2]===1}">✓</button><button class="nein ${u[2]===2?"an":""}" data-act="we" data-v="2" aria-label="nicht angetroffen" aria-pressed="${u[2]===2}">✗</button></div></div>`;
+}
+function strKarte(s, i){
+  const L = B.w ? weListe(s) : null, auf = istAuf(i), f = fort(s);
+  return `
+    <div class="str ${f.n>0&&f.offen===0?"fertig":""} ${auf?"auf":""}" data-i="${i}">
+      <button class="skopf" data-act="klapp" aria-expanded="${auf}">${kopfHtml(s,i)}</button>
+      <div class="sbar" aria-hidden="true"><i class="e" style="width:${f.n?100*f.e/f.n:0}%"></i><i class="x" style="width:${f.n?100*f.nein/f.n:0}%"></i></div>
+      ${auf ? `<div class="sbody">
+      <div class="kopf"><span class="stift" aria-hidden="true">✎</span><input class="name klein-n" data-f="0" value="${esc(s[0])}" placeholder="Straßenname" aria-label="Straßenname ändern"><button class="weg" data-act="weg" aria-label="Straße entfernen">×</button></div>
+      ${s[3] ? `<div class="hinweis"><span>💡</span><textarea class="notiz" data-f="3" rows="2" aria-label="Hinweis zur Straße">${esc(s[3])}</textarea></div>` : ""}
+      ${L ? `<div class="we-kopf"><span>Wohneinheiten</span><span><b class="we-z">${f.e}</b> angetroffen · <b class="we-zn">${f.nein}</b> nicht · <b class="we-zo">${f.offen}</b> offen</span></div>
+      <div class="we-liste">${L.map((u,j)=>weZeile(u,j)).join("")}</div>
+      ${f.offen ? `<button class="mini rest" data-act="rest-nein">Alle übrigen „nicht angetroffen“</button>` : ""}` : `
+      <div class="zeile">
+        <div class="feld"><div class="l">Wohnungen</div><div class="step"><button data-act="minus" data-f="1" aria-label="weniger">−</button><input inputmode="numeric" data-f="1" value="${s[1]}" aria-label="Wohnungen"><button data-act="plus" data-f="1" aria-label="mehr">+</button></div></div>
+        <div class="feld"><div class="l">erreicht</div><div class="step"><button data-act="minus" data-f="2" aria-label="weniger">−</button><input inputmode="numeric" data-f="2" value="${s[2]}" aria-label="erreicht"><button data-act="plus" data-f="2" aria-label="mehr">+</button></div>
+          <button class="alle" data-act="alle">✓ alle erreicht</button></div>
+      </div>`}
+      <div class="extra">
+        ${B.w ? `<button class="mini" data-act="we-neu">+ Wohneinheit</button>` : ""}
+        ${s[3] ? "" : `<button class="mini" data-act="notiz">+ Notiz zur Straße</button>`}
+        ${s[4] ? `<div class="onl"><span>💳 online gezahlt</span><b>${eur(s[4])}</b><button class="mini" data-act="onl-plus">+ Zahlung</button></div>` : `<button class="mini" data-act="onl-plus">+ Online-Zahlung</button>`}
+      </div></div>` : ""}
+    </div>`;
+}
+function kopfNeu(i){ const box = document.querySelector(`.str[data-i="${i}"]`); if(!box) return; const s = B.s[i], f = fort(s);
+  box.querySelector(".skopf").innerHTML = kopfHtml(s,i); box.classList.toggle("fertig", f.n>0 && f.offen===0);
+  const [e,x] = box.querySelectorAll(".sbar i"); e.style.width = (f.n?100*f.e/f.n:0)+"%"; x.style.width = (f.n?100*f.nein/f.n:0)+"%";
+  const q = c => box.querySelector(c); if(q(".we-z")){ q(".we-z").textContent=f.e; q(".we-zn").textContent=f.nein; q(".we-zo").textContent=f.offen; } }
 function zeichnen(){
   const m = $("#main"), o = online();
   m.innerHTML = `
@@ -183,20 +274,9 @@ function zeichnen(){
     <div class="bez"><div class="k">${esc(B.ti||"Sternsingeraktion")} ${esc(B.j)} · ${esc(GE())} ${esc(B.nr)}</div><h1>${esc(B.n)}</h1>
       <label>Tourverantwortliche*r<input id="begl" value="${esc(B.b)}" placeholder="Dein Name" autocomplete="name"></label></div>
     ${location.protocol==="file:" && !B.bsp ? `<p class="warn">Diese Seite ist als Datei geöffnet. Manche Handys löschen die Eingaben dann beim Schließen. Besser: den QR-Code vom Zählteam mit der Kamera scannen.</p>` : ""}
-    ${B.bsp ? "" : `<p class="hint">Je Straße die Wohnungen prüfen und eintragen, wie viele erreicht wurden. <b id="speicherStatus">✓ auf diesem Handy gespeichert</b></p>`}
-    ${B.s.map((s,i)=>`
-    <div class="str ${s[1]>0&&s[2]>=s[1]?"fertig":""}" data-i="${i}">
-      <div class="kopf"><input class="name" data-f="0" value="${esc(s[0])}" placeholder="Straßenname" aria-label="Straßenname"><button class="weg" data-act="weg" aria-label="Straße entfernen">×</button></div>
-      <div class="zeile">
-        <div class="feld"><div class="l">Wohnungen</div><div class="step"><button data-act="minus" data-f="1" aria-label="weniger">−</button><input inputmode="numeric" data-f="1" value="${s[1]}" aria-label="Wohnungen"><button data-act="plus" data-f="1" aria-label="mehr">+</button></div></div>
-        <div class="feld"><div class="l">erreicht</div><div class="step"><button data-act="minus" data-f="2" aria-label="weniger">−</button><input inputmode="numeric" data-f="2" value="${s[2]}" aria-label="erreicht"><button data-act="plus" data-f="2" aria-label="mehr">+</button></div>
-          <button class="alle" data-act="alle">✓ alle erreicht</button></div>
-      </div>
-      <div class="extra">
-        ${s[3] ? `<textarea class="notiz" data-f="3" rows="2" placeholder="Besonderheit, z. B. Haus 12 bitte nicht klingeln">${esc(s[3])}</textarea>` : `<button class="mini" data-act="notiz">+ Notiz</button>`}
-        ${s[4] ? `<div class="onl"><span>💳 online gezahlt</span><b>${eur(s[4])}</b><button class="mini" data-act="onl-plus">+ Zahlung</button></div>` : `<button class="mini" data-act="onl-plus">+ Online-Zahlung</button>`}
-      </div>
-    </div>`).join("")}
+    ${B.bsp ? "" : `<p class="hint">${B.w ? "Straße antippen zum Aufklappen. Je Wohneinheit: <b>✓</b> angetroffen, <b>✗</b> nicht angetroffen, <b>💬</b> Kommentar." : "Straße antippen zum Aufklappen. Wohnungen prüfen und eintragen, wie viele erreicht wurden."} <b id="speicherStatus">✓ auf diesem Handy gespeichert</b></p>`}
+    ${B.s.length>1 ? `<div class="alleauf"><button class="mini" data-act="alle-auf">Alle aufklappen</button><button class="mini" data-act="alle-zu">Alle zuklappen</button></div>` : ""}
+    ${B.s.map((s,i)=>strKarte(s,i)).join("")}
     <button class="neu" id="neu">+ Straße hinzufügen</button>
     <p class="klein" style="text-align:center;margin:18px 0 0">ZeasyTour · Version ${APP_VERSION}</p>`;
   summen();
@@ -213,24 +293,35 @@ $("#main").addEventListener("input", e => {
   const box = t.closest(".str"); if(!box) return;
   const s = B.s[+box.dataset.i], f = +t.dataset.f;
   s[f] = (f===0 || f===3) ? t.value : Math.max(0, parseInt(t.value,10)||0);
-  sichern(); summen();
+  sichern(); summen(); kopfNeu(+box.dataset.i);
 });
 $("#main").addEventListener("click", e => {
   const b = e.target.closest("button"); if(!b) return;
   if(b.dataset.act==="scan") return scanStart();
+  if(b.dataset.act==="alle-auf" || b.dataset.act==="alle-zu"){ B.o = b.dataset.act==="alle-auf" ? B.s.map((_,i)=>i) : []; sichern(); zeichnen(); return; }
   if(b.dataset.act==="einfuegen") return oeffne("pLaden");
   if(b.dataset.act==="online") return onlineZeigen();
-  if(b.id==="neu"){ B.s.push(["",0,0]); sichern(); zeichnen(); const n=document.querySelectorAll(".str .name"); n[n.length-1].focus(); return; }
+  if(b.id==="neu"){ B.s.push(B.w ? ["",0,0,"",0,[]] : ["",0,0]); istAuf(0); B.o.push(B.s.length-1); sichern(); zeichnen(); const n=document.querySelectorAll(".str .name"); n[n.length-1].focus(); return; }
   const box = b.closest(".str"); if(!box) return;
   const i = +box.dataset.i, s = B.s[i], f = +b.dataset.f;
-  if(b.dataset.act==="weg"){ if(s[0]||s[1]){ b.textContent = b.dataset.sicher ? "×" : "Löschen?"; if(!b.dataset.sicher){ b.dataset.sicher="1"; b.style.width="auto"; return; } } B.s.splice(i,1); sichern(); zeichnen(); return; }
-  if(b.dataset.act==="notiz"){ const ta = document.createElement("textarea"); ta.className = "notiz"; ta.dataset.f = "3"; ta.rows = 2; ta.placeholder = "Besonderheit, z. B. Haus 12 bitte nicht klingeln"; b.replaceWith(ta); ta.focus(); return; }
+  if(b.dataset.act==="klapp"){ istAuf(i); B.o = B.o.includes(i) ? B.o.filter(x=>x!==i) : B.o.concat(i); sichern(); zeichnen();
+    if(B.o.includes(i)) setTimeout(()=>{ const k=document.querySelector(`.str[data-i="${i}"]`); if(k && k.getBoundingClientRect().top < 70) k.scrollIntoView({block:"start"}); }, 0); return; }
+  if(b.dataset.act==="we-kom"){ const j = +b.closest(".we").dataset.j, u = s[5][j]; $("#kWer").textContent = (u[0]||"(ohne Name)") + (u[1]?" · Nr. "+u[1]:"");
+    $("#kHinw").textContent = u[3] ? "💡 Hinweis: " + u[3] : ""; $("#kText").value = u[5]||""; $("#kWeg").style.display = u[5] ? "" : "none";
+    $("#pKom").dataset.i = i; $("#pKom").dataset.j = j; oeffne("pKom"); setTimeout(()=>$("#kText").focus(), 50); return; }
+  if(b.dataset.act==="rest-nein"){ s[5].forEach(u=>{ if(!u[2]) u[2]=2; }); weSync(s); sichern(); zeichnen(); return; }
+  if(b.dataset.act==="weg"){ if(s[0]||s[1]){ b.textContent = b.dataset.sicher ? "×" : "Löschen?"; if(!b.dataset.sicher){ b.dataset.sicher="1"; b.style.width="auto"; return; } } B.s.splice(i,1); if(Array.isArray(B.o)) B.o = B.o.filter(x=>x!==i).map(x=>x>i?x-1:x); sichern(); zeichnen(); return; }
+  if(b.dataset.act==="notiz"){ const ta = document.createElement("textarea"); ta.className = "notiz"; ta.dataset.f = "3"; ta.rows = 2; ta.placeholder = "Notiz zur Straße, z. B. Haus 12 bitte nicht klingeln"; b.replaceWith(ta); ta.focus(); return; }
   if(b.dataset.act==="onl-plus"){ zahlungErfassen(i); return; }
+  if(b.dataset.act==="we-neu"){ $("#weStr").textContent = s[0] || "(ohne Name)"; $("#weName").value = ""; $("#weNr").value = ""; $("#weFehler").textContent = ""; $("#pWe").dataset.i = i; oeffne("pWe"); setTimeout(()=>$("#weName").focus(), 50); return; }
+  if(b.dataset.act==="we"){ const row = b.closest(".we"), u = s[5][+row.dataset.j], v = +b.dataset.v; u[2] = u[2]===v ? 0 : v;
+    row.className = "we st" + u[2]; row.querySelectorAll(".we-b button").forEach(x => { const an = +x.dataset.v===u[2]; x.classList.toggle("an", an); x.setAttribute("aria-pressed", an); });
+    weSync(s); kopfNeu(i); const r = box.querySelector(".rest"); if(r && !s[5].some(u=>!u[2])) r.remove(); sichern(); summen(); return; }
   if(b.dataset.act==="plus") s[f] = (+s[f]||0) + 1;
   if(b.dataset.act==="minus") s[f] = Math.max(0, (+s[f]||0) - 1);
   if(b.dataset.act==="alle") s[2] = +s[1]||0;
   box.querySelectorAll("input[data-f]").forEach(inp => { if(inp.dataset.f!=="0") inp.value = s[+inp.dataset.f]; });
-  sichern(); summen();
+  sichern(); summen(); kopfNeu(i);
 });
 const oeffne = id => { $("#"+id).classList.add("auf"); };
 const schliesse = id => { $("#"+id).classList.remove("auf"); if(id==="pScan") scanStopp(); };
@@ -258,6 +349,14 @@ function zahlungErfassen(i){
   oeffne("pZahlung"); setTimeout(()=>$("#zBetrag").focus(), 50);
 }
 const buchen = (i, c) => { const s = B.s[i]; while(s.length<4) s.push(s.length===3?"":0); s[4] = Math.max(0, (+s[4]||0) + c); sichern(); zeichnen(); };
+const komSetzen = txt => { const s = B.s[+$("#pKom").dataset.i], u = s && s[5] && s[5][+$("#pKom").dataset.j]; if(!u) return;
+  while(u.length<5) u.push(u.length===3?"":-1); u[5] = txt; sichern(); zeichnen(); schliesse("pKom"); };
+$("#kOk").addEventListener("click", () => komSetzen($("#kText").value.trim()));
+$("#kWeg").addEventListener("click", () => komSetzen(""));
+$("#weOk").addEventListener("click", () => { const n = $("#weName").value.trim(), nr = $("#weNr").value.trim();
+  if(!n && !nr){ $("#weFehler").textContent = "Bitte einen Namen oder eine Haus-Nr. eingeben."; return; }
+  const s = B.s[+$("#pWe").dataset.i]; while(s.length<5) s.push(s.length===3?"":0); if(!Array.isArray(s[5])) s[5] = [];
+  s[5].push([n, nr, 0, "", -1]); weSync(s); istAuf(+$("#pWe").dataset.i); if(!B.o.includes(+$("#pWe").dataset.i)) B.o.push(+$("#pWe").dataset.i); sichern(); zeichnen(); schliesse("pWe"); });
 $("#zOk").addEventListener("click", () => { const c = centAus($("#zBetrag").value); if(!c){ $("#zFehler").textContent = "Bitte einen Betrag eingeben."; return; } buchen(+$("#pZahlung").dataset.i, c); schliesse("pZahlung"); });
 $("#zKorr").addEventListener("click", () => { const i=+$("#pZahlung").dataset.i; B.s[i][4]=0; sichern(); zeichnen(); schliesse("pZahlung"); });
 $("#oEintragen").addEventListener("click", () => { const c = centAus($("#oBetrag").value); if(!c){ $("#oOk").textContent = "Bitte einen Betrag eingeben."; return; }
@@ -290,7 +389,8 @@ function scanStopp(){ if(scanTimer){ clearInterval(scanTimer); scanTimer=null; }
 /* ---------- Rückgabe an das Zählteam ---------- */
 $("#fertig").addEventListener("click", async () => {
   if(B.bsp){ alert2("Das ist nur die Beispiel-Liste. Bitte zuerst den Code deiner Tour scannen."); return; }
-  const r = {t:"zr",v:1,a:B.a,j:B.j,g:B.g,nr:B.nr,n:B.n,b:B.b,s:B.s.filter(s=>s[0]||s[1]||s[4]).map(s=>{ const x=[s[0],+s[1]||0,+s[2]||0]; if(s[3]||s[4]) x.push(String(s[3]||"").trim()); if(s[4]) x.push(+s[4]); return x; }),ts:Date.now()};
+  const r = {t:"zr",v:1,a:B.a,j:B.j,g:B.g,nr:B.nr,n:B.n,b:B.b,s:B.s.filter(s=>s[0]||s[1]||s[4]||weListe(s)).map(s=>{ const x=[s[0],+s[1]||0,+s[2]||0], L=B.w?weListe(s):null; if(s[3]||s[4]||L) x.push(String(s[3]||"").trim()); if(s[4]||L) x.push(+s[4]||0);
+    if(L) x.push(L.map(u => { const y = u[4]>=0 ? [u[4], u[2]] : [u[0], u[1], u[2]]; if(u[5]) y.push(u[5]); return y; })); return x; }),ts:Date.now()};
   const code = ("zr-" + await kodieren(r)).toUpperCase();
   try{
     if(code.length > 2200) throw new Error("lang");
@@ -314,7 +414,13 @@ async function ausCode(txt){
 }
 function uebernehmen(d){
   let gespeichert = null; if(!d.bsp) try{ gespeichert = JSON.parse(localStorage.getItem("zeasy-begleiter:" + d.a + ":" + d.g) || "null"); }catch(e){}
-  B = gespeichert || {t:"zb",v:1,bsp:d.bsp||0,a:d.a,j:d.j,g:d.g,nr:d.nr,n:d.n,b:d.b||"",s:d.s.map(s=>[s[0]||"", +s[1]||0, +s[2]||0, s[3]||"", +s[4]||0])};
+  const neuWe = s => Array.isArray(s[5]) ? s[5].map((u,j)=>[String(u[0]||""), String(u[1]||""), [0,1,2].includes(+u[2])?+u[2]:0, String(u[3]||""), j]) : null;
+  B = gespeichert || {t:"zb",v:1,bsp:d.bsp||0,a:d.a,j:d.j,g:d.g,nr:d.nr,n:d.n,b:d.b||"",s:d.s.map(s=>{ const x=[s[0]||"", +s[1]||0, +s[2]||0, s[3]||"", +s[4]||0], L=neuWe(s); if(L) x.push(L); return x; })};
+  if(gespeichert) for(const s of d.s){ const L = neuWe(s); if(!L) continue; // neu hinzugekommene Wohneinheiten-Listen übernehmen
+    const z = B.s.find(x=>String(x[0]).trim().toLowerCase()===String(s[0]||"").trim().toLowerCase());
+    if(z && !weListe(z)){ while(z.length<5) z.push(z.length===3?"":0); z[5] = L; weSync(z); }
+    else if(!z) B.s.push([s[0]||"", +s[1]||0, +s[2]||0, s[3]||"", 0, L]); }
+  B.w = d.w ? 1 : 0; // Straßen- oder Wohneinheitenebene laut Zeasy-Einstellung dieser Tour
   B.ge = d.ge || B.ge || "Gruppe"; B.gm = d.gm || B.gm || ""; B.ti = d.ti || B.ti || "Sternsingeraktion"; B.n = d.n || B.n;
   B.p = d.p || null;
   sichern(); zeichnen(); window.scrollTo(0,0);
